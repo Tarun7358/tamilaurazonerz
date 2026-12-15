@@ -13,10 +13,10 @@ export const SITE = {
   founderPhoto: '/images/taz-founder.jpg',
   founderTitle: 'Founder — Tamil Aura Zonerz (TAZ)',
   socials: {
-    instagram: 'https://www.instagram.com/clasherofficial0/',
-    instagramHandle: '@clasherofficial0',
-    youtube: 'https://www.youtube.com/@clasherliveop',
-    youtubeHandle: '@clasherliveop',
+    instagram: 'https://www.instagram.com/tamil_aura_zonerz/',
+    instagramHandle: '@tamil_aura_zonerz',
+    youtube: 'https://www.youtube.com/@tamilaurazonerz',
+    youtubeHandle: '@tamilaurazonerz',
     discord: 'https://discord.com/',
   },
 };
@@ -157,3 +157,4 @@ export const SPONSOR_TIERS = [
     ],
   },
 ];
+
